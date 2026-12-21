@@ -1,0 +1,4 @@
+interface:
+  display_name: "医学论文选刊"
+  short_description: "按近期同刊原创论文、DOI 和投稿要求判断医学稿件适配度"
+  default_prompt: "使用 $journal-selector 对照近期同刊原创论文，核验 DOI，判断我的稿件能否直投。"
